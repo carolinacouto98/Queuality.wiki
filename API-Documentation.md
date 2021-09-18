@@ -1,3 +1,4 @@
+## Módulo de Secções
 ## GET /sections
 Pedido
 Headers: content-type: application/json
