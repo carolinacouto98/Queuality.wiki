@@ -418,7 +418,8 @@ Headers: content-type: application/json
 
 Body:
 
-    {
+{
+
     "_id": Identificador da nova secção,
     "workingHours": {
         "begin": "09:00:00",
@@ -427,14 +428,16 @@ Body:
     }
 }
 
-## Respostas
+**Respostas**
 
 Status Code : 201
 
 Headers : content-type: application/json
 
 Body:
+
  {
+
     "title": "Add a Section",
     "class": [ "Section" ],
     "properties": {
@@ -467,6 +470,7 @@ Headers: content-type: application/json
 Body: 
 
 {
+
     "error": {
         "name": "ALREADY_EXISTS",
         "status": 409,
@@ -481,6 +485,7 @@ Headers: content-type: application/json
 Body: 
 
 {
+
     "error": {
         "name": "BAD_REQUEST",
         "status": 400,
@@ -491,6 +496,7 @@ Body:
 ## GET /sections/:sectionId
 
 **Pedido**
+
 Headers: content-type: application/json
 
 Path Parameter : sectionId - o identificador da secção
@@ -504,6 +510,7 @@ Headers: content-type: application/json
 Body: 
 
 {
+
     "title": "Get Section",
     "class": [ "Section" ],
     "properties": {
@@ -600,6 +607,7 @@ Headers: content-type: application/json
 Body: 
 
 {
+
     "error": {
         "name": "NOT_FOUND",
         "status": 404,
@@ -618,6 +626,7 @@ Path Parameter : sectionId - o identificador da secção
 Body:
 
 {
+
     "workingHours": {
         "begin" : "09:30",
         "end": "20:00",
@@ -634,6 +643,7 @@ Headers: content-type: application/json
 Body:
 
 {
+
     "title": "Update a Section",
     "class": [
         {
@@ -708,6 +718,7 @@ Body:
 
 
 {
+
     "error": {
         "name": "BAD_REQUEST",
         "status": 400,
@@ -722,6 +733,7 @@ Headers: content-type: application/json
 Body:
 
 {
+
     "error": {
         "name": "NOT_FOUND",
         "status": 404,
@@ -747,6 +759,7 @@ Headers : content-type: application/json
 Body: 
 
 {
+
     "title": "Delete a Section",
     "links": [
         {
@@ -763,6 +776,7 @@ Headers: content-type: application/json
 Body:
 
 {
+
     "error": {
         "name": "NOT_FOUND",
         "status": 404,
@@ -788,6 +802,7 @@ Headers: content-type: application/json
 Body :
 
  {
+
     "title": "Get Tickets",
     "class": [ "Tickets" ],
     "properties": [
@@ -814,6 +829,7 @@ Headers: content-type: application/json
 Body:
 
 {
+
     "error": {
         "name": "NOT_FOUND",
         "status": 404,
@@ -841,6 +857,7 @@ Headers: content-type: application/json
 Body:
 
 {
+
     "title": "Next Ticket",
     "class": [ "Tickets" ],
     "properties": "B4",
@@ -860,6 +877,7 @@ Headers: content-type: application/json
 Body:
 
 {
+
     "error": {
         "name": "NOT_FOUND",
         "status": 404,
@@ -874,6 +892,7 @@ Headers: content-type: application/json
 Body:
 
 {
+
     "error": {
         "name": "NOT_FOUND",
         "status": 404,
@@ -892,6 +911,7 @@ Path Parameter : sectionId - o identificador da secção
 Body:
 
 {
+
     "subject": Nome do assunto
 }
 
@@ -905,6 +925,7 @@ Body :
 
 
 {
+
     "title": "Add a Ticket",
     "class": [ "Tickets" ],
     "properties": 6,
@@ -928,6 +949,7 @@ Body:
 
 
 {
+
     "error": {
         "name": "NOT_FOUND",
         "status": 404,
@@ -942,6 +964,7 @@ Headers: content-type: application/json
 Body:
 
 {
+
     "error": {
         "name": "NOT_FOUND",
         "status": 404,
@@ -958,6 +981,7 @@ Headers: content-type: application/json
 Path Parameter : sectionId - o identificador da secção
 
 **Respostas**
+
 Status Code: 200
                         
 Headers: content-type: application/json
@@ -965,6 +989,7 @@ Headers: content-type: application/json
 Body: 
 
 {
+
     "title": "Get Subjects",
     "class": [ "Subjects" ],
     "properties": "Section 1",
@@ -1203,6 +1228,7 @@ Headers: content-type: application/json
 Body:
 
 {
+
     "error": {
         "name": "NOT_FOUND",
         "status": 404,
@@ -1221,6 +1247,7 @@ Path Parameter : sectionId - o identificador da secção
 Body:
 
 {
+
     "name": Nome do assunto,
     "priority": false,
     "description": "CC"
@@ -1234,6 +1261,7 @@ Headers: content-type: application/json
 Body: 
 
 {
+
     "title": "Add a Subject",
     "class": [ "Subject" ],
     "properties": {
@@ -1268,6 +1296,7 @@ Headers: content-type: application/json
 Body:
 
 {
+
     "error": {
         "name": "NOT_FOUND",
         "status": 404,
@@ -1282,6 +1311,7 @@ Headers: content-type: application/json
 Body:
 
 {
+
     "error": {
         "name": "ALREADY_EXISTS",
         "status": 409,
@@ -1296,6 +1326,7 @@ Headers: content-type: application/json
 Body:
 
 {
+
     "error": {
         "name": "BAD_REQUEST",
         "status": 400,
@@ -1316,6 +1347,7 @@ subjectName - o identificador do assunto
 Body:
 
 {
+
    "desks": ["desk1", "desk2"]   
 }    
 
@@ -1329,6 +1361,7 @@ Headers: content-type: application/json
 Body: 
 
 {
+
     "title": "Update a Subject",
     "class": [ "Subject" ],
     "properties": {
@@ -1363,6 +1396,7 @@ Headers: content-type: application/json
 Body:
 
 {
+
     "error": {
         "name": "NOT_FOUND",
         "status": 404,
@@ -1377,6 +1411,7 @@ Headers: content-type: application/json
 Body:
 
 {
+
     "error": {
         "name": "NOT_FOUND",
         "status": 404,
@@ -1391,6 +1426,7 @@ Headers: content-type: application/json
 Body:
 
 {
+
     "error": {
         "name": "BAD_REQUEST",
         "status": 400,
@@ -1411,6 +1447,7 @@ subjectName - o identificador do assunto
 Body:
 
 {
+
     "ticket": Bilhete a ser removido
 }
     
@@ -1423,6 +1460,7 @@ Headers: content-type: application/json
 Body : 
 
 {
+
     "title": "Remove a Ticket",
     "class": [ "Ticket" ],
     "properties": "A5",
@@ -1441,6 +1479,7 @@ Headers: content-type: application/json
 Body:
 
 {
+
     "error": {
         "name": "NOT_FOUND",
         "status": 404,
@@ -1455,6 +1494,7 @@ Headers: content-type: application/json
 Body:
 
 {
+
     "error": {
         "name": "NOT_FOUND",
         "status": 404,
@@ -1469,6 +1509,7 @@ Headers: content-type: application/json
 Body:
 
 {
+
     "error": {
         "name": "NOT_FOUND",
         "status": 404,
@@ -1495,6 +1536,7 @@ Headers: content-type: application/json
 Body : 
 
 {
+
     "title": "Delete a Subject",
     "class": [ "Subject" ],
     "links": [
@@ -1512,6 +1554,7 @@ Headers: content-type: application/json
 Body:
 
 {
+
     "error": {
         "name": "NOT_FOUND",
         "status": 404,
@@ -1526,6 +1569,7 @@ Headers: content-type: application/json
 Body:
 
 {
+
     "error": {
         "name": "NOT_FOUND",
         "status": 404,
@@ -1556,6 +1600,7 @@ Headers: content-type: application/json
 Body : 
 
 {
+
     "title": "Get Appointments",
     "class": [ "Appointments" ],
     "links": [
@@ -1602,6 +1647,7 @@ Headers: content-type: application/json
 Body:
 
 {
+
     "error": {
         "name": "NOT_FOUND",
         "status": 404,
@@ -1620,6 +1666,7 @@ Path Parameter : sectionId - o identificador da secção
 Body:
 
 {
+
     "date": "10/3/2021 19:00",
     "subject": Descrição do assunto
 }
@@ -1633,6 +1680,7 @@ Headers: content-type: application/json
 Body : 
 
 {
+
     "title": "Add an Appointment",
     "class": [ "Appointments" ],
     "properties": {
@@ -1651,6 +1699,7 @@ Headers: content-type: application/json
 Body:
 
 {
+
     "error": {
         "name": "NOT_FOUND",
         "status": 404,
@@ -1665,6 +1714,7 @@ Headers: content-type: application/json
 Body:
 
 {
+
     "error": {
         "name": "NOT_FOUND",
         "status": 404,
@@ -1679,6 +1729,7 @@ Headers: content-type: application/json
 Body:
 
 {
+
     "error": {
         "name": "BAD_REQUEST",
         "status": 400,
@@ -1705,6 +1756,7 @@ Headers: content-type: application/json
 Body : 
 
 {
+
     "title": "Get an Appointment",
     "class": [ "Appointment" ],
     "properties": {
@@ -1751,6 +1803,7 @@ Headers: content-type: application/json
 Body:
 
 {
+
     "error": {
         "name": "NOT_FOUND",
         "status": 404,
@@ -1765,6 +1818,7 @@ Headers: content-type: application/json
 Body:
 
 {
+
     "error": {
         "name": "NOT_FOUND",
         "status": 404,
@@ -1783,6 +1837,7 @@ Path Parameter : appointmentId - o identificador da marcação
 Body:
 
 {
+
     "date": "10/6/2021 16:00"
 }
 
@@ -1795,6 +1850,7 @@ Headers: content-type: application/json
 Body : 
 
 {
+
     "title": "Update an Appointment",
     "class": [ "Appointment" ],
     "properties": {
@@ -1825,6 +1881,7 @@ Headers: content-type: application/json
 Body:
 
 {
+
     "error": {
         "name": "NOT_FOUND",
         "status": 404,
@@ -1839,6 +1896,7 @@ Headers: content-type: application/json
 Body:
 
 {
+
     "error": {
         "name": "BAD_REQUEST",
         "status": 400,
@@ -1864,6 +1922,7 @@ Headers: content-type: application/json
 Body : 
 
 {
+
     "title": "Delete an Appointment",
     "class": [ "Appointment" ],
     "links": [ 
@@ -1882,6 +1941,7 @@ Headers: content-type: application/json
 Body:
 
 {
+
     "error": {
         "name": "NOT_FOUND",
         "status": 404,
@@ -1911,6 +1971,7 @@ Headers: content-type: application/json
 Body : 
 
 {
+
     "title": "Get Available Hours",
     "class": [ "Appointment" ],
     "properties": [
@@ -1952,6 +2013,7 @@ Headers: content-type: application/json
 Body:
 
 {
+
     "error": {
         "name": "NOT_FOUND",
         "status": 404,
@@ -1966,6 +2028,7 @@ Headers: content-type: application/json
 Body:
 
 {
+
     "error": {
         "name": "NOT_FOUND",
         "status": 404,
@@ -1980,6 +2043,7 @@ Headers: content-type: application/json
 Body:
 
 {
+
     "error": {
         "name": "BAD_REQUEST",
         "status": 400,
@@ -2003,7 +2067,9 @@ Status Code: 200
 Headers: content-type: application/json
 
 Body :
+
 {
+
     "title": "Get Available Day",
     "class": [ "Appointment" ],
     "properties": "2021-09-17T11:08:34.421Z",
@@ -2019,24 +2085,27 @@ Body :
 
 Status Code: 404
 
-Headers: content-type: application/json\par
+Headers: content-type: application/json
+
 Body:
-\begin{minted}{json}
+
 {
+
     "error": {
         "name": "NOT_FOUND",
         "status": 404,
         "message": "The section Section 6 is not in the database"
     }
 }
-\end{minted}
 
-Status Code: 400\par
+Status Code: 400
+
 Headers: content-type: application/json
 
 Body:
 
 {
+
     "error": {
         "name": "BAD_REQUEST",
         "status": 400,
@@ -2061,6 +2130,7 @@ Headers: content-type: application/json
 Body: 
 
 {
+
     "title": "Get Employees",
     "class": [ "Employees" ],
     "links": [
@@ -2321,6 +2391,7 @@ Headers: content-type: application/json
 Body: 
 
 {
+
     "_id": "joana.campos.786@gmail.com",
     "name": "Joana Campos"
 }
@@ -2335,6 +2406,7 @@ Headers: content-type: application/json
 Body: 
 
 {
+
     "title": "Add an Employee",
     "class": [ "Employee" ],
     "properties": {
@@ -2363,6 +2435,7 @@ Headers: content-type: application/json
 Body: 
 
 {
+
     "error": {
         "name": "ALREADY_EXISTS",
         "status": 409,
@@ -2377,6 +2450,7 @@ Headers: content-type: application/json
 Body: 
 
 {
+
     "error": {
         "name": "BAD_REQUEST",
         "status": 400,
@@ -2394,7 +2468,8 @@ Path Parameter: employeeId- o identifacor do funcionário
 
 Body: 
 
- {
+{
+
     "roles": ["Manage Sections"],
     "sections": ["Section 2"],
     "desk": "desk2",
@@ -2410,6 +2485,7 @@ Headers: content-type: application/json
 Body: 
 
 {
+
     "title": "Update an Employee",
     "class": [ "Employee" ],
     "properties": {
@@ -2438,6 +2514,7 @@ Headers: content-type: application/json
 Body:
 
 {
+
     "error": {
         "name": "BAD_REQUEST",
         "status": 400,
@@ -2453,6 +2530,7 @@ Headers: content-type: application/json
 Body:
 
 {
+
     "error": {
         "name": "NOT_FOUND",
         "status": 404,
@@ -2477,6 +2555,7 @@ Headers: content-type: application/json
 Body: 
 
 {
+
     "title": "Delete an Employee",
     "class": [ "Employee" ],
     "links": [
@@ -2494,6 +2573,7 @@ Headers: content-type: application/json
 Body:
 
 {
+
     "error": {
         "name": "NOT_FOUND",
         "status": 404,
